@@ -1,0 +1,41 @@
+Order_ID,Order_Date,Order_Time,Customer_Name,City,Restaurant_Name,Cuisine_Type,Food_Item,Category,Quantity,Unit_Price,Discount,Delivery_Fee,Total_Amount,Payment_Method,Delivery_Partner,Delivery_Time_Minutes,Order_Status,Rating,Distance_KM
+ORD001,2024-01-01,10:15,Ravi Kumar,Hyderabad,Biryani Bros,Indian,Chicken Biryani,Biryani,2,180,20,30,370,UPI,Ramesh,28,Delivered,4.5,3.2
+ORD002,2024-01-01,11:30,Priya Sharma,Mumbai,Pizza Palace,Italian,Margherita Pizza,Pizza,1,350,0,40,390,Credit Card,Suresh,35,Delivered,4.0,5.1
+ORD003,2024-01-01,12:00,Ankit Singh,Delhi,Burger Hub,Fast Food,Zinger Burger,Burgers,3,120,30,25,385,Cash,Kiran,22,Delivered,4.8,2.5
+ORD004,2024-01-01,13:45,Sneha Patel,Bangalore,Dosa Delight,South Indian,Masala Dosa,Dosa,2,90,0,20,200,UPI,Vijay,18,Delivered,5.0,1.8
+ORD005,2024-01-01,14:00,Rohan Mehta,Chennai,Noodle Nation,Chinese,Veg Noodles,Chinese,1,200,10,30,220,Wallet,Ravi,40,Delivered,3.5,6.0
+ORD006,2024-01-02,09:30,Kavita Rao,Hyderabad,Biryani Bros,Indian,Mutton Biryani,Biryani,1,250,0,30,280,UPI,Ramesh,32,Delivered,4.7,3.2
+ORD007,2024-01-02,10:45,Sanjay Nair,Mumbai,Pizza Palace,Italian,Pepperoni Pizza,Pizza,2,400,50,40,790,Credit Card,Suresh,38,Delivered,4.2,5.1
+ORD008,2024-01-02,12:15,Aisha Khan,Delhi,Burger Hub,Fast Food,Veggie Burger,Burgers,2,100,0,25,225,UPI,Kiran,25,Delivered,4.6,2.5
+ORD009,2024-01-02,13:00,Vikram Joshi,Bangalore,Dosa Delight,South Indian,Rava Dosa,Dosa,1,80,0,20,100,Cash,Vijay,20,Delivered,4.9,1.8
+ORD010,2024-01-02,15:30,Meena Reddy,Chennai,Noodle Nation,Chinese,Chicken Fried Rice,Chinese,2,220,20,30,450,Wallet,Ravi,45,Delivered,3.8,6.0
+ORD011,2024-01-03,08:00,Ravi Kumar,Hyderabad,Sushi Stop,Japanese,Sushi Platter,Japanese,1,500,0,50,550,Credit Card,Arun,50,Delivered,4.3,7.5
+ORD012,2024-01-03,11:00,Priya Sharma,Mumbai,Biryani Bros,Indian,Veg Biryani,Biryani,2,150,15,30,315,UPI,Suresh,30,Cancelled,0,5.1
+ORD013,2024-01-03,12:30,Ankit Singh,Delhi,Pizza Palace,Italian,BBQ Pizza,Pizza,1,380,0,40,420,Cash,Deepak,42,Delivered,4.4,4.8
+ORD014,2024-01-03,13:15,Sneha Patel,Bangalore,Burger Hub,Fast Food,Chicken Burger,Burgers,3,130,20,25,390,UPI,Vijay,28,Delivered,4.7,2.5
+ORD015,2024-01-03,14:45,Rohan Mehta,Chennai,Dosa Delight,South Indian,Onion Dosa,Dosa,2,85,0,20,190,Wallet,Ravi,22,Delivered,5.0,2.0
+ORD016,2024-01-04,09:00,Kavita Rao,Hyderabad,Burger Hub,Fast Food,Double Patty,Burgers,1,160,0,25,185,UPI,Ramesh,30,Delivered,4.1,3.5
+ORD017,2024-01-04,10:30,Sanjay Nair,Mumbai,Noodle Nation,Chinese,Dim Sum,Chinese,2,180,10,30,350,Credit Card,Suresh,38,Delivered,4.3,5.1
+ORD018,2024-01-04,12:00,Aisha Khan,Delhi,Sushi Stop,Japanese,Ramen Bowl,Japanese,1,450,0,50,500,UPI,Kiran,55,Delivered,4.0,7.0
+ORD019,2024-01-04,13:30,Vikram Joshi,Bangalore,Pizza Palace,Italian,Four Cheese Pizza,Pizza,1,420,40,40,420,Cash,Vijay,35,Delivered,4.5,5.1
+ORD020,2024-01-04,15:00,Meena Reddy,Chennai,Biryani Bros,Indian,Egg Biryani,Biryani,2,160,0,30,350,Wallet,Ravi,28,Delivered,4.8,3.2
+ORD021,2024-01-05,08:30,Ravi Kumar,Hyderabad,Dosa Delight,South Indian,Ghee Dosa,Dosa,1,100,0,20,120,UPI,Arun,18,Delivered,5.0,1.8
+ORD022,2024-01-05,09:45,Priya Sharma,Mumbai,Burger Hub,Fast Food,Fish Burger,Burgers,2,140,10,25,270,Credit Card,Suresh,26,Delivered,4.2,2.5
+ORD023,2024-01-05,11:15,Ankit Singh,Delhi,Noodle Nation,Chinese,Manchurian,Chinese,1,190,0,30,220,Cash,Deepak,40,Delivered,3.9,6.0
+ORD024,2024-01-05,12:45,Sneha Patel,Bangalore,Sushi Stop,Japanese,Maki Roll,Japanese,2,300,25,50,575,UPI,Vijay,52,Cancelled,0,7.5
+ORD025,2024-01-05,14:00,Rohan Mehta,Chennai,Biryani Bros,Indian,Prawn Biryani,Biryani,1,280,0,30,310,Wallet,Ravi,35,Delivered,4.6,3.2
+ORD026,2024-01-06,09:00,Kavita Rao,Hyderabad,Pizza Palace,Italian,Veggie Supreme,Pizza,1,360,30,40,370,UPI,Ramesh,36,Delivered,4.3,5.1
+ORD027,2024-01-06,10:15,Sanjay Nair,Mumbai,Dosa Delight,South Indian,Paper Dosa,Dosa,3,70,0,20,230,Credit Card,Suresh,22,Delivered,4.7,1.8
+ORD028,2024-01-06,12:30,Aisha Khan,Delhi,Biryani Bros,Indian,Chicken Biryani,Biryani,2,180,20,30,370,UPI,Kiran,28,Delivered,4.5,3.2
+ORD029,2024-01-06,13:45,Vikram Joshi,Bangalore,Noodle Nation,Chinese,Spring Rolls,Chinese,2,150,0,30,330,Cash,Vijay,38,Delivered,4.1,6.0
+ORD030,2024-01-06,15:00,Meena Reddy,Chennai,Burger Hub,Fast Food,Chicken Strips,Burgers,1,110,0,25,135,Wallet,Ravi,24,Delivered,4.4,2.5
+ORD031,2024-01-07,08:00,Ravi Kumar,Hyderabad,Noodle Nation,Chinese,Hakka Noodles,Chinese,1,180,0,30,210,UPI,Arun,42,Delivered,3.7,6.0
+ORD032,2024-01-07,11:00,Priya Sharma,Mumbai,Sushi Stop,Japanese,Tempura,Japanese,1,400,0,50,450,Credit Card,Suresh,48,Delivered,4.1,7.5
+ORD033,2024-01-07,12:15,Ankit Singh,Delhi,Dosa Delight,South Indian,Mysore Masala,Dosa,2,95,0,20,210,Cash,Deepak,20,Delivered,5.0,1.8
+ORD034,2024-01-07,13:30,Sneha Patel,Bangalore,Biryani Bros,Indian,Veg Biryani,Biryani,1,150,10,30,170,UPI,Vijay,30,Delivered,4.6,3.2
+ORD035,2024-01-07,15:00,Rohan Mehta,Chennai,Pizza Palace,Italian,Chicken Tikka Pizza,Pizza,2,390,0,40,820,Wallet,Ravi,40,Delivered,4.8,5.1
+ORD036,2024-01-08,09:30,Kavita Rao,Hyderabad,Burger Hub,Fast Food,Paneer Burger,Burgers,2,120,0,25,265,UPI,Ramesh,27,Delivered,4.5,2.5
+ORD037,2024-01-08,10:45,Sanjay Nair,Mumbai,Biryani Bros,Indian,Mutton Biryani,Biryani,1,250,20,30,260,Credit Card,Suresh,32,Delivered,4.9,3.2
+ORD038,2024-01-08,12:00,Aisha Khan,Delhi,Noodle Nation,Chinese,Schezwan Rice,Chinese,2,200,0,30,430,UPI,Kiran,38,Delivered,4.0,6.0
+ORD039,2024-01-08,13:15,Vikram Joshi,Bangalore,Sushi Stop,Japanese,Edamame,Japanese,1,200,0,50,250,Cash,Vijay,45,Delivered,4.3,7.5
+ORD040,2024-01-08,14:30,Meena Reddy,Chennai,Dosa Delight,South Indian,Set Dosa,Dosa,3,80,0,20,260,Wallet,Ravi,20,Delivered,4.7,1.8
